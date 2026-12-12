@@ -1,5 +1,5 @@
-import React from "react";
-
+import React, { useState } from "react";
+import { Link } from "react-router-dom";
 
 const MovieCard = ({ movie, skeleton }) => {
   const [imageError, setImageError] = useState(false);
@@ -19,22 +19,23 @@ const MovieCard = ({ movie, skeleton }) => {
 
   return (
     <div className="movie-card">
-      <Link to={`/${movie.imdbID}`}>
-        {!showPlaceholder ? (
-          <img
-            src={poster}
-            alt={movie.Title}
-            className="movie-card__img"
-            onError={() => setImageError(true)} 
-          />
-        ) : (
-          <div className="movie-card__poster-placeholder">
-            Movie Poster
-            <br />
-            Not Available
-          </div>
+      <Link to={`/${movie.imdbID}`} />
+      {!showPlaceholder ? (
+        <img
+          src={poster}
+          alt={movie.Title}
+          className="movie-card__img"
+          onError={() => setImageError(true)}
+        />
+      ) : (
+        <div className="movie-card__poster-placeholder">
+          Movie Poster
+          <br />
+          Not Available
+        </div>
       )}
-    
     </div>
   );
-}
+};
+
+export default MovieCard;

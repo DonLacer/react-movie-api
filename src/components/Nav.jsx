@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from "react";
 import axios from "axios";
 import { useNavigate, useLocation } from "react-router-dom";
-import logo from "../assest/fes-logo.png"
+import logo from "../assets/fes-logo.png";
 
-const API_KEY = import.meta.env.VITE_OMDB_API_KEY;
+const API_KEY = process.env.REACT_APP_OMDB_API_KEY;
 
 const Nav = ({ setSearchData, setLoading }) => {
   const navigate = useNavigate();
@@ -12,9 +12,10 @@ const Nav = ({ setSearchData, setLoading }) => {
 
   async function handleSubmit(formData) {
     const query = formData.get("serchInput");
-    setSeachTerm(query); // remember it so the reset restores it  
+    setSearchTerm(query); // remember it so the reset restores it
     fetchMovies(query);
-    if (location.pathname !== "/") { //this is for when doing a search
+    if (location.pathname !== "/") {
+      //this is for when doing a search
       navigate("/");
     }
   }
@@ -55,9 +56,9 @@ const Nav = ({ setSearchData, setLoading }) => {
         className="search-form"
         id="searchForm"
         name="searchForm"
-      >
+      />
     </nav>
-  )
+  );
 };
 
 export default Nav;

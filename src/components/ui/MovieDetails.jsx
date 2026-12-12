@@ -29,4 +29,6 @@ const MovieDetails = () => {
   useEffect(() => {
     getMovieDetails();
   }, [imdbID]);
-}
+};
+
+export default MovieDetails;
