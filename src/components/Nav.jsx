@@ -50,6 +50,13 @@ const Nav = ({ setSearchData, setLoading }) => {
           <span>Simplified</span> Flix
         </div>
       </div>
+      <div className="search__container">
+        <input
+          type="text"
+          name="serchInput"
+          placeholder="Search for a movie..."
+        />
+      </div>
 
       <form
         action={handleSubmit}
