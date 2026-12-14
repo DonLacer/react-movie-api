@@ -511,5 +511,6 @@ footer {
 footer {
   background-color: black;
   color: white;
-  padding: 20px;
+  font-size: 20px;
+  padding: 40px;
 }

@@ -18,8 +18,7 @@ const MovieCard = ({ movie, skeleton }) => {
   const showPlaceholder = !poster || imageError;
 
   return (
-    <div className="movie-card">
-      <Link to={`/${movie.imdbID}`} />
+    <Link to={`/${movie.imdbID}`}>
       {!showPlaceholder ? (
         <img
           src={poster}
@@ -33,8 +32,9 @@ const MovieCard = ({ movie, skeleton }) => {
           <br />
           Not Available
         </div>
-      )}
-    </div>
+  )}
+</Link>
+  
   );
 };
 

@@ -29,6 +29,22 @@ const MovieDetails = () => {
   useEffect(() => {
     getMovieDetails();
   }, [imdbID]);
+
+  if (loading) return <p>Loading...</p>;
+
+  return (
+    <div className="movie-details">
+      <img src={movie?.Poster} alt={movie?.Title} />
+
+      <div>
+        <h1>{movie?.Title}</h1>
+        <p>{movie?.Year}</p>
+        <p>{movie?.Genre}</p>
+        <p>Rating: {movie?.imdbRating}</p>
+        <p>{movie?.Plot}</p>
+      </div>
+    </div>
+  );
 };
 
 export default MovieDetails;
