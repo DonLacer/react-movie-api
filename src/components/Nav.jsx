@@ -52,7 +52,7 @@ const Nav = ({ setSearchData, setLoading }) => {
       </div>
       <div className="search__container" />
       <form action={handleSubmit} className="search-form">
-        <input
+        <input className="search-form__input"
           type="text"
           name="serchInput"
           placeholder="Search for a movie..."
