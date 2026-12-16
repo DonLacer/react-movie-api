@@ -1,17 +1,17 @@
 {
   "files": {
     "main.css": "/react-movie-api/static/css/main.c21ebada.css",
-    "main.js": "/react-movie-api/static/js/main.b7d92a39.js",
+    "main.js": "/react-movie-api/static/js/main.634addd2.js",
     "static/js/453.5b3ebe09.chunk.js": "/react-movie-api/static/js/453.5b3ebe09.chunk.js",
     "static/media/fes-logo.png": "/react-movie-api/static/media/fes-logo.75a3b889d6cbc2c4ae55.png",
     "static/media/bg-movie-blur.png": "/react-movie-api/static/media/bg-movie-blur.58a52473d0ca6d00f9db.png",
     "index.html": "/react-movie-api/index.html",
     "main.c21ebada.css.map": "/react-movie-api/static/css/main.c21ebada.css.map",
-    "main.b7d92a39.js.map": "/react-movie-api/static/js/main.b7d92a39.js.map",
+    "main.634addd2.js.map": "/react-movie-api/static/js/main.634addd2.js.map",
     "453.5b3ebe09.chunk.js.map": "/react-movie-api/static/js/453.5b3ebe09.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.c21ebada.css",
-    "static/js/main.b7d92a39.js"
+    "static/js/main.634addd2.js"
   ]
 }
