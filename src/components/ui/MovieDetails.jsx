@@ -30,7 +30,7 @@ const MovieDetails = () => {
     getMovieDetails();
   }, [imdbID]);
 
-  if (loading) return <p>Loading...</p>;
+  if (loading) return <p className="loading-message">Loading...</p>;
 
   return (
     <div className="movie-details__container">

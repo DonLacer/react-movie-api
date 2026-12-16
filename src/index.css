@@ -517,6 +517,12 @@ footer {
   flex-direction: column;
 }
 
+.loading-message {
+  text-align: center;
+  width: 100%;
+  padding: 24px 0;
+}
+
 footer {
   margin-top: auto;
 }
