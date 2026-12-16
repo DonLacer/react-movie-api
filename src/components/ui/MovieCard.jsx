@@ -33,6 +33,12 @@ const MovieCard = ({ movie, skeleton }) => {
           Not Available
         </div>
   )}
+    <h3 className="movie-card__title">
+      {movie.Title}
+    </h3>
+    <p className="movie-card__year">
+      {movie.Year}
+    </p>
 </Link>
   
   );

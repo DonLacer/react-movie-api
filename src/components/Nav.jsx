@@ -21,20 +21,24 @@ const Nav = ({ setSearchData, setLoading }) => {
   }
 
   async function fetchMovies(query) {
-    setLoading(true);
-    const { data } = await axios.get(
-      `https://www.omdbapi.com/?s=${query}&apikey=${API_KEY}`,
-    );
+    try {
+      setLoading(true);
 
-    setSearchData({
-      results: data.Search || [], //empty array needed in case no movies found
-      query: query,
-    });
+      const { data } = await axios.get(
+        `https://www.omdbapi.com/?s=${query}&apikey=${API_KEY}`,
+      );
 
-    // Simulate 0.5 second delay to show skeleton loading state
-    setTimeout(() => {
-      setLoading(false);
-    }, 500);
+      setSearchData({
+        results: data.Search || [], //empty array needed in case no movies found
+        query: query,
+      });
+    } catch (error) {
+      console.error("Error fetching movies:", error);
+    } finally {
+      setTimeout(() => {
+        setLoading(false);
+      }, 500);
+    }
   }
 
   useEffect(() => {
@@ -52,7 +56,8 @@ const Nav = ({ setSearchData, setLoading }) => {
       </div>
       <div className="search__container" />
       <form action={handleSubmit} className="search-form">
-        <input className="search-form__input"
+        <input
+          className="search-form__input"
           type="text"
           name="serchInput"
           placeholder="Search for a movie..."

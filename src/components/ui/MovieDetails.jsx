@@ -33,7 +33,7 @@ const MovieDetails = () => {
   if (loading) return <p>Loading...</p>;
 
   return (
-     <div className="movie-details__container">
+    <div className="movie-details__container">
       <div className="movie-details__back">
         <Link to="/" className="movie-details__back-link">
           ← Back
@@ -86,6 +86,6 @@ const MovieDetails = () => {
       </div>
     </div>
   );
-}
+};
 
 export default MovieDetails;
